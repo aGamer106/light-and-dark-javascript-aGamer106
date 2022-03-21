@@ -1,0 +1,17 @@
+/*.bg-dark, navbar-dark {*/
+/*  background-color: black;*/
+/*  color: white !important;*/
+
+/*}*/
+
+.footer{
+  width: 12%;
+  position: relative;
+}
+
+.navbar-footer{
+  position: relative;
+  left: 90%;
+}
+
+

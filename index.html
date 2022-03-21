@@ -5,6 +5,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Light/Dark Classes</title>
+        <link href="style.css" rel="stylesheet">
         <link
             href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css"
             rel="stylesheet"
@@ -19,7 +20,7 @@
         <script src="script.js"></script> 
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light" id="navbar">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#">Home</a>
                 <button
@@ -48,12 +49,12 @@
             </div>
         </nav>
         <div class="container mb-5">
-            <h1>This is the Light theme</h1>
+            <h1 id="title">This is the Light theme</h1>
         </div>
         <div class="container mb-5">
-            <div class="row">
+            <div class="row" id="rezist" style = "display: flex">
                 <div class="col column">
-                    <div class="card">
+                    <div class="card" >
                         <div class="card-body">
                             <h2 class="card-title">Column 1 of 3</h2>
                             <div class="card-text">
@@ -371,7 +372,7 @@
             </div>
         </div>
         <div class="container mb-5">
-            <table class="table table-striped">
+            <table class="table table-striped" id="table">
                 <thead>
                     <tr>
                         <th scope="col">Some</th>
@@ -470,7 +471,7 @@
         </div>
         <nav class="navbar mt-5">
             <div class="container-fluid">
-                <span class="navbar-text">This is the footer</span>
+                <span class="navbar-text" id="footer">This is the footer</span>
             </div>
         </nav>
     </body>
